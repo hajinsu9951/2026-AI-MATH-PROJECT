@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """step24c: 보고서 fid의 드라이브 렌더 썸네일 존재 여부로 미리보기 가용성 판정 →
-불능 카드만 가용 팀으로 교체 (명세민 웹 사례 포함 전 카드 동일 기준)"""
+불능 카드만 가용 팀으로 교체 (○○○ 웹 사례 포함 전 카드 동일 기준)"""
 import sys, re, os, json, subprocess
 sys.stdout.reconfigure(encoding='utf-8')
 SP = os.path.dirname(os.path.abspath(__file__))

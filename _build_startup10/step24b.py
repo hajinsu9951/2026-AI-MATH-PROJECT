@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """step24b: 드라이브 미리보기 렌더 불가(렌더 썸네일 부재) 최우수 6편 → 렌더 가능한 우수 팀으로 교체.
-명세민 웹 사례(장려)는 이전 지시대로 유지."""
+○○○ 웹 사례(장려)는 이전 지시대로 유지."""
 import sys, re, os, json
 sys.stdout.reconfigure(encoding='utf-8')
 SP = os.path.dirname(os.path.abspath(__file__))

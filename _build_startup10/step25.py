@@ -11,7 +11,7 @@ bak = IDX + '.bak-step25'
 if not os.path.exists(bak):
     shutil.copyfile(IDX, bak)
 
-# 1) members 마스킹: ["31002","구승훈"] → ["3····","구○○"]
+# 1) members 마스킹: ["3····","○○○"] → ["3····","○○○"]
 def mask(m):
     sid, name = m.group(1), m.group(2)
     return '["%s····","%s○○"]' % (sid[0], name[0])
